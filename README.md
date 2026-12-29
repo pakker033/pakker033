@@ -25,7 +25,6 @@ My goal is to become a versatile developer, continuously expanding my knowledge 
 ### 📫 Connect with me
 
 - GitHub: [@pakker033](https://github.com/pakker033)
-- Instagram: [@peter.opakker] https://instagram.com/peter.oparker
 
 ---
 

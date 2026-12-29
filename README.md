@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hello, I'm Peter Pakker!
 
-<!--
-**pakker033/pakker033** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🇧🇷 Brazilian developer passionate about technology, programming and web development.
 
-Here are some ideas to get you started:
+I'm currently learning and exploring different technologies, building projects and improving my programming skills along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technologies & Tools
+
+- **Frontend:** HTML, CSS, JavaScript
+- **Backend:** Node.js
+- **Programming:** Python
+- **Tools:** Git, GitHub, VS Code
+
+### 🚀 Currently
+
+- 📚 Improving my JavaScript skills.
+- 🌐 Exploring web development.
+- 🛠️ Building personal projects and experiments.
+- 💡 Always learning something new.
+
+### 🎯 Goals
+
+My goal is to become a versatile developer, continuously expanding my knowledge and creating useful, creative and functional projects.
+
+### 📫 Connect with me
+
+- GitHub: [@pakker033](https://github.com/pakker033)
+
+---
+
+*"Every expert was once a beginner."*

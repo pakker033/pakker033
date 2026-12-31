@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Peter Pakker!
+# 👋 WSP, I'm Pakker!
 
 🇧🇷 Brazilian developer passionate about technology, programming and web development.
 
